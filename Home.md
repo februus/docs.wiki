@@ -1,3 +1,4 @@
+# 轻松使用git写博客
 ## Intro
 Github作为一个面向开源及私有软件项目的托管平台，在开发界受到极高的关注。我们不仅可以将代码托管给github，还可以在github上写博客。网上有很多种教程教我们在github上搭建博客，但是我们仍然有一种很简单的方法，可以快速在git上发布我们自己的文字博客。
 
@@ -24,5 +25,5 @@ Github作为一个面向开源及私有软件项目的托管平台，在开发�
 2.既然我们用到了这些标记，那么我们的博客就必须规避这些特殊字符的出现；
 
 如果你觉得这些都满足不了你了（基本上大部分人满足不了，哈哈），你可以参照下面的博客，搭建功能更为强大的博客：
-1.[如何搭建一个独立博客——简明Github Pages与Hexo教程](http://cnfeat.com/2014/05/10/2014-05-11-how-to-build-a-blog/)
+1.[如何搭建一个独立博客——简明Github Pages与Hexo教程](http://cnfeat.com/2014/05/10/2014-05-11-how-to-build-a-blog/)  
 2.[搭建一个免费的，无限流量的Blog](http://www.ruanyifeng.com/blog/2012/08/blogging_with_jekyll.html)
