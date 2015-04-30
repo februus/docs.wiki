@@ -8,4 +8,8 @@ This is chapter 1.
 
 ### 三级标题
 
+[http://www.xuetangx.com](http://www.xuetangx.com)
+[www.baidu.com](www.baidu.com)
+[Baidu](www.baidu.com)
+
 我们在## 这里使用 算不算标题？
