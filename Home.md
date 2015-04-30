@@ -3,7 +3,7 @@ Github作为一个面向开源及私有软件项目的托管平台，在开发�
 
 ## HOW
 我们下面开始介绍如何在github上快速发表博客：
-1）首先我们需要建一个repository，这个过程无须赘述；
+1）首先我们需要建一个repository，这个过程无须赘述；   
 2）我们的博客格式为.md（是的，每个repository都可以有一个README.md文件，这就是我们熟知的markdown文件），我们可以通过Sublime Text或者Notepad打开Markdown文件；
 3）在编辑博客内容的时候，我们可以通过一些标记，对我们的博客进行简洁的排版。我们在Tags中会介绍；
 4）提交到我们的repository上即可。
