@@ -15,7 +15,7 @@ This is chapter 1.
 **加粗**
 
 `import os`
-`print "hello world"`
+`print ""`
 
 放在**中间**呢
 _斜体_
